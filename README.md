@@ -50,6 +50,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
+| [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
 ## Recursion
 |  |
 | ------- |
@@ -68,8 +69,17 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
