@@ -15,6 +15,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0093-restore-ip-addresses](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/main/0093-restore-ip-addresses/) | Medium |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Stack
 |  |
 | ------- |
@@ -23,6 +24,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -31,6 +33,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Array
 |  |
 | ------- |
@@ -46,6 +49,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Math
 |  |
 | ------- |
@@ -82,4 +86,8 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 <!---LeetCode Topics End-->
