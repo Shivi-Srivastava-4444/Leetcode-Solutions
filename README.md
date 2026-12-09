@@ -11,6 +11,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0093-restore-ip-addresses](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/main/0093-restore-ip-addresses/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Backtracking
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
 | ------- |
@@ -41,6 +43,7 @@ A repository of all the Leetcode questions I am solving.
 | [0033-search-in-rotated-sorted-array](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
+| [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -83,6 +86,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -91,4 +95,16 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
