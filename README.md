@@ -54,6 +54,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0009-palindrome-number) |
 | [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
 ## Recursion
 |  |
