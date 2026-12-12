@@ -45,6 +45,7 @@ A repository of all the Leetcode questions I am solving.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A repository of all the Leetcode questions I am solving.
 | [0002-add-two-numbers](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0009-palindrome-number) |
 | [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -110,4 +113,5 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
