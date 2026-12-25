@@ -30,6 +30,7 @@ A repository of all the Leetcode questions I am solving.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
@@ -63,6 +64,7 @@ A repository of all the Leetcode questions I am solving.
 | [0007-reverse-integer](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0009-palindrome-number) |
 | [0202-happy-number](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0672-bulb-switcher-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
@@ -105,6 +107,7 @@ A repository of all the Leetcode questions I am solving.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
@@ -115,4 +118,8 @@ A repository of all the Leetcode questions I am solving.
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Shivi-Srivastava-4444/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
